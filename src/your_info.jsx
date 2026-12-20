@@ -2,11 +2,11 @@
 
 // your_info.jsx
 
-import backgroundClip from './assets/images/Background.png';
-import brightstarcommandClip from './assets/images/BrightStarCommand-clip.gif';
-import projectcondemnationClip from './assets/images/ProjectCondemnation-clip.gif';
-import coldcoreClip from './assets/images/ColdCore-clip.gif';
-import projectgp1Clip from './assets/images/ProjectGP1-clip.gif';
+import backgroundClip from 'src/assets/images/Background.png';
+import brightstarcommandClip from 'src/assets/images/BrightStarCommand-clip.gif';
+import projectcondemnationClip from 'src/assets/images/ProjectCondemnation-clip.gif';
+import coldcoreClip from 'src/assets/images/ColdCore-clip.gif';
+import projectgp1Clip from 'src/assets/images/ProjectGP1-clip.gif';
 
 const backgroundImageUrl = backgroundClip;
 
