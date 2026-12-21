@@ -15,7 +15,7 @@ const name = {
   firstname: 'Pablo',
   lastname: 'Alexander Wilis',
   // Enter as url a link where your resume can be downloaded (dropbox, OneDrive, etc.)
-  url: 'https://www.google.com',
+  url: 'https://drive.google.com/drive/folders/1hDscPrOrkNPJb2cw7Tq9guPbT_t7q6o5?usp=drive_link',
 };
 
 // Display your job title or skills or whatever you want in the typewriter
