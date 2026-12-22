@@ -58,11 +58,11 @@ const Navbar = () => {
                   <span className='link-span'>About Me</span>
                 </a>
               </li>
-              <li className="nav-item">
-                <a href="#ContactMe" className={`nav-link ${isMenuOpen ? 'not-blurred' : ''}`}>
-                  <span className='link-span'>Contact Me</span>
-                </a>
-              </li>
+              {/*<li className="nav-item">*/}
+              {/*  <a href="#ContactMe" className={`nav-link ${isMenuOpen ? 'not-blurred' : ''}`}>*/}
+              {/*    <span className='link-span'>Contact Me</span>*/}
+              {/*  </a>*/}
+              {/*</li>*/}
               <li className="nav-item">
                 <a href={url} className={`nav-link ${isMenuOpen ? 'not-blurred' : ''}`}>
                   <span className='link-span'>
